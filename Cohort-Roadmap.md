@@ -4,20 +4,20 @@ At W3Develops, we build to learn. Below is the project roadmap for teams:
 # W3Develops-Cohort Build-to-Learn Roadmap
 |Act   |Focus 	|Task |Description  |
 | -----|--------|:---:| ----------:|
-|**Act 1** |**Project Setup**|#1|Meet Your Team|
+|**Act 1** |**[Project Setup](https://github.com/w3develops/pmrok/wiki/Cohort-Roadmap#act-1---project-setup)**|#1|Meet Your Team|
 |      |	|#2  |	Set Goals & Expectations  |
 |      |	|#3  |	Set a Team Lead  |
 |      |	|#4  |	Brainstorm Project Ideas  |
 |      |	|#5  |	Define Your Workflow  |
 |      |	|#6  |	Setup Your Development Environment  |
 |      |	|#7  | 	Define Your MVP  |
-|**Act 2** |**Development Sprints** **(repeated for each Sprint)|#1|Plan the Sprint|
+|**Act 2** |****[Development Sprints**](https://github.com/w3develops/pmrok/wiki/Cohort-Roadmap#act-2---development-sprints)**(repeated for each Sprint)|#1|Plan the Sprint|
 |      |	|#2  |	Start the Sprint  |
 |      |	|#3  |	Team Standup Review  |
 |      |	|#4  |	Team Progress Review |
 |      |	|#5  |	Code Review & Merge  |
 |      |	|#6  |	Completed Sprint Review  |
-|**Act 3** |**Project Closure**|#1|Tidy up your code & project structure|
+|**Act 3** |[**Project Closure**](https://github.com/w3develops/pmrok/wiki/Cohort-Roadmap#act-3---project-closure)|#1|Tidy up your code & project structure|
 |      |	|#2  |	Polish the User Experience  |
 |      |	|#3  |	Deploy It!  |
 |      |	|#4  |	MVP #1 - Share it with trusted & experienced colleagues  |
