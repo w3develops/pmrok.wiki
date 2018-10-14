@@ -11,7 +11,7 @@ At W3Develops, we build to learn. Below is the project roadmap for teams:
 |      |	|#5  |	Define Your Workflow  |
 |      |	|#6  |	Setup Your Development Environment  |
 |      |	|#7  | 	Define Your MVP  |
-|**Act 2** |****[Development Sprints**](https://github.com/w3develops/pmrok/wiki/Cohort-Roadmap#act-2---development-sprints)**(repeated for each Sprint)|#1|Plan the Sprint|
+|**Act 2** |**[Development Sprints](https://github.com/w3develops/pmrok/wiki/Cohort-Roadmap#act-2---development-sprints)**(repeated for each Sprint)|#1|Plan the Sprint|
 |      |	|#2  |	Start the Sprint  |
 |      |	|#3  |	Team Standup Review  |
 |      |	|#4  |	Team Progress Review |
