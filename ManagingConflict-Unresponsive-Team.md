@@ -17,6 +17,6 @@ One of the most frustrating situations you'll face as a W3Develops PM is when me
    2. Identify members of the team who may need technical assistance and schedule pair programming sessions to mentor and support them. Team members sometimes leave Cohorts because they are overwhelmed and this is one step you can take to prevent this situation.
    3. Life Happens! Events sometimes occur in peoples lives that will prevent them from honoring a commitment. Make sure the team understands that if this should occur what matters isn't that they leave, but how they leave. Communicating the need to exit to the PM should be a requirement, not an option.
   4.  If a team member stops responding, allow a reasonable time frame for continuing to reach out to them (no more than one week). If they still haven't responded, divide their work among the rest of the team, adjust your project schedule accordingly, and move on.
- 5.   Use the weekly team checkins to report team members who have stopped participating. Depending on the size of your team, the complexity of the project, and where you are at within the Voyage, you might also want to ask for the addition of new team members to fill the gap.
+ 5.   Use the weekly team checkins to report team members who have stopped participating. Depending on the size of your team, the complexity of the project, and where you are at within the Cohort, you might also want to ask for the addition of new team members to fill the gap.
 
 (pic)
