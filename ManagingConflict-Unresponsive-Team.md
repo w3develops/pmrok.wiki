@@ -13,7 +13,7 @@ One of the most frustrating situations you'll face as a W3Develops PM is when me
 
   1.  At your first team meeting:
        *  Make sure your team understands the importance of teamwork, supporting each other, and the commitment they've made to completing the Cohort.
-       *  Collect everyone's Discord id, email address, and any other communication channel that will help you maintain contact as the COhort progresses.
+       *  Collect everyone's Discord id, email address, and any other communication channel that will help you maintain contact as the Cohort progresses.
    2. Identify members of the team who may need technical assistance and schedule pair programming sessions to mentor and support them. Team members sometimes leave Cohorts because they are overwhelmed and this is one step you can take to prevent this situation.
    3. Life Happens! Events sometimes occur in peoples lives that will prevent them from honoring a commitment. Make sure the team understands that if this should occur what matters isn't that they leave, but how they leave. Communicating the need to exit to the PM should be a requirement, not an option.
   4.  If a team member stops responding, allow a reasonable time frame for continuing to reach out to them (no more than one week). If they still haven't responded, divide their work among the rest of the team, adjust your project schedule accordingly, and move on.
