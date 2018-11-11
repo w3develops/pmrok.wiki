@@ -7,7 +7,7 @@
 <hr>
 <details>
 <summary>About Cohorts</summary><a href="https://github.com/w3develops/pmrok/wiki/Cohort-Roadmap">Cohort Roadmap</a>
-<br> <a href="https://github.com/w3develops/pmrok/wiki/Cohort-Workflow">Voyage Workflow</a>
+<br> <a href="https://github.com/w3develops/pmrok/wiki/Cohort-Workflow">Cohort Workflow</a>
 </details>
 <hr>
 <details>
