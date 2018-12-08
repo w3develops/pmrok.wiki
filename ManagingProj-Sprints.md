@@ -6,7 +6,7 @@ Remember that the goal of a sprint is to develop and release a set of capabiliti
 Dividing your project in this way and planning and executing in a progression allows the team to adapt to change and to start tasks at the optimal point in time when enough details are known to allow development to be both efficient and result in something that is relevant.
 ## What Are the Milestones in a Sprint?
 
-![Sprint Milestones](https://raw.githubusercontent.com/w3develops/pmrok/development/diagrams/Sprint%20Milestones.png)
+![Sprint Milestones](https://github.com/w3develops/pmrok/blob/master/diagrams/Sprint%20Milestones.png)
 
 Sprint Milestones
 
