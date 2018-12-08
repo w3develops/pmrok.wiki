@@ -76,7 +76,7 @@ Regardless of which tool you might choose a prime requirement is that the tool m
 
 ### Meeting Tools/Pair Programming
 
-  *  [Discord](https://appear.in/)- Discords has text chat, voice chat, video calls, and screen sharing. They are all free and can have multiple people in them at once. It is very valuable and our primary form of meetings at the moment.
+  *  [Discord](https://discord.gg/ckQ52gA)- Discords has text chat, voice chat, video calls, and screen sharing. They are all free and can have multiple people in them at once. It is very valuable and our primary form of meetings at the moment.
   *  [Appear.in](https://appear.in/)- some teams swear by this tool for it's flexiblity and ease of use for doing meetings.
   *  [Google hangouts](https://hangouts.google.com/) - great for audio/video meetings and has screenshare functionality. Everyone needs to have a gmail account though.
   *  [Jitsi](https://meet.jit.si/) 
