@@ -35,7 +35,7 @@ A GitHub wiki as been set up in this repo to act as a file cabinet for the infor
 
 We will be using GitHub Projects to track both current events and dates (like Cohorts) and also for planning and tracking any PM-specific projects we might undertake.
 
- * [PM Calendar](https://github.com/Chingu-cohorts/pmrok/projects/1)
+ * [PM Calendar](https://github.com/w3develops/pmrok/projects/1)
 
 ## Useful Information
 ### People
@@ -52,10 +52,10 @@ TBD
 TBD
 ### Tools
 
-Planning a project, managing scope, tracking progress, and performing periodic adjustments to compensate for change requires constant communication with your team and effective management of the project backlog. Perfoming these activities is time consuming and can be tedious. Luckily, there are many tools available that can help you focus on the results rather than just the steps.
+Planning a project, managing scope, tracking progress, and performing periodic adjustments to compensate for change requires constant communication with your team and effective management of the project backlog. Performing these activities is time consuming and can be tedious. Luckily, there are many tools available that can help you focus on the results rather than just the steps.
 ### Meeting Planning
 
-Scheduling meetings in an organization like the Chingus is complicated by the fact our team mates are spread across many continents and timezones. Coupled with team mate obligations outside of the Chingu universe this makes finding meeting times suitable for all team members as difficult as trying to nail jello to a tree.
+Scheduling meetings in an organization like the w3Develops is complicated by the fact our team mates are spread across many continents and time zones. Coupled with team mate obligations outside of the w3Develops universe this makes finding meeting times suitable for all team members as difficult as trying to nail jello to a tree.
 
 A few tools that can help determine optimal meeting times are:
 
@@ -63,12 +63,12 @@ A few tools that can help determine optimal meeting times are:
   *   [Timezone](http://timezone.me/en/meeting-planner)
 ### Project Management
 
-A major part of project management is organizing the information you collect from your team and organizing it in a way that is actionable. Tools such as the following help you create a backlog of tasks that can be tracked as they progress through various states such as Next, Blocked, In Progress, Revew, and Completed.
+A major part of project management is organizing the information you collect from your team and organizing it in a way that is actionable. Tools such as the following help you create a backlog of tasks that can be tracked as they progress through various states such as Backlog, To Do, In Progress, Revew, and Completed.
 
 Regardless of which tool you might choose a prime requirement is that the tool must support sharing assignments and progress with the team.
 
-  *  [Asana](https://github.com/Chingu-cohorts/pmrok/wiki/www.asana.com)  
   *  [GitHub Projects](https://help.github.com/articles/about-project-boards/)
+  *  [Asana](https://github.com/Chingu-cohorts/pmrok/wiki/www.asana.com)  
   *  [Trello](https://github.com/Chingu-cohorts/pmrok/wiki/www.trello.com) 
   *  [Waffle](https://github.com/Chingu-cohorts/pmrok/wiki/www.waffle.io)
   *  [ZenHub](https://www.zenhub.com/)
@@ -76,6 +76,7 @@ Regardless of which tool you might choose a prime requirement is that the tool m
 
 ### Meeting Tools/Pair Programming
 
+  *  [Discord](https://appear.in/)- Discords has text chat, voice chat, video calls, and screen sharing. They are all free and can have multiple people in them at once. It is very valuable and our primary form of meetings at the moment.
   *  [Appear.in](https://appear.in/)- some teams swear by this tool for it's flexiblity and ease of use for doing meetings.
   *  [Google hangouts](https://hangouts.google.com/) - great for audio/video meetings and has screenshare functionality. Everyone needs to have a gmail account though.
   *  [Jitsi](https://meet.jit.si/) 
@@ -96,22 +97,11 @@ In your role as a PM you may find the following useful.
 ### Project Management Methodologies
 
  *   [The Agile Manifesto](http://agilemanifesto.org/)
- *   [A Short Introduction to the Scrum Methodology](https://medium.com/chingu/a-short-introduction-to-the-scrum-methodology-7a23431b9f17)
- *   [6 Tips of Building Efficent Team in Chingu](https://medium.com/chingu/6-tips-of-building-efficient-team-in-chingu-3477c2f7305b)
- *   [Project Scope — what it is and why it’s important](https://medium.com/chingu/project-scope-what-it-is-and-why-its-important-1a07c8e07dbf)
-
-### Chingu Resources
-
- *   [If You Ever Get One of these 5 Chingus On Your Team You Just Hit the Remote Dev Jackpot](https://medium.com/chingu/if-you-ever-get-one-these-5-chingus-on-your-team-you-just-hit-the-remote-dev-jackpot-79a1e22de12a)
- *   [@redrocket on his experience as PM and his team's workflow in Voyage-2](https://youtu.be/6TsFBW-c6to)
- *   [Taking the reins: A Junior Developer’s voyage as a PM](https://medium.com/chingu/taking-the-reins-a-junior-developers-voyage-as-a-pm-c2883ae04467)
+ *   [A Short Introduction to the Scrum Methodology](https://medium.com/p/463a5a302d2c?source=your_stories_page---------------------------)
 
 ### Voyages
 
-  *  [Build-2-Learn Roadmap](https://medium.com/chingu/voyage-build-2-learn-roadmap-ba4e25dda59e)
-  *  [The Voyage 3 Remote Developer Project Process](https://medium.com/chingu/the-voyage-3-remote-developer-project-process-2eda5aea2d51)
-  *  [The Voyage 3 Handbook](https://medium.com/chingu/the-voyage-3-handbook-1487c688a17a)
-  *  [So I'm Supposed to be a PM for my Remote Dev Team](https://medium.com/@tropicalchancer/so-im-supposed-to-be-a-project-manager-for-my-remote-dev-team-what-the-do-i-do-4fb8a244b85f)
+  *  [The Cohort Handbook](https://medium.com/w3develops/w3develops-cohorts-handbook-b25ed1fd7685)
 
 ### Project Management Organizations
 
