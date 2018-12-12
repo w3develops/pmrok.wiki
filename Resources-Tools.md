@@ -66,28 +66,20 @@ In your role as a PM you may find the following useful.
 
   *  [The Agile Manifesto](http://agilemanifesto.org/)
   *  [A Short Introduction to the Scrum Methodology](https://medium.com/@jondevops/a-short-introduction-to-the-scrum-methodology-463a5a302d2c)
-  *  [6 Tips of Building Efficient Team in Chingu](https://medium.com/chingu/6-tips-of-building-efficient-team-in-chingu-3477c2f7305b)
-  *  [Project Scope — what it is and why it’s important](https://medium.com/chingu/project-scope-what-it-is-and-why-its-important-1a07c8e07dbf)
 
-**Chingu Resources**
+**Cohorts**
 
-  *   [If You Ever Get One of these 5 Chingus On Your Team You Just Hit the Remote Dev Jackpot](https://medium.com/chingu/if-you-ever-get-one-these-5-chingus-on-your-team-you-just-hit-the-remote-dev-jackpot-79a1e22de12a)
-  *   [@redrocket on his experience as PM and his team's workflow in Voyage-2](https://youtu.be/6TsFBW-c6to)
-  *   [Taking the reins: A Junior Developer’s voyage as a PM](https://medium.com/chingu/taking-the-reins-a-junior-developers-voyage-as-a-pm-c2883ae04467)
-
-**Voyages**
-
-  *   [Build-2-Learn Roadmap](https://medium.com/chingu/voyage-build-2-learn-roadmap-ba4e25dda59e)    
- * [The Voyage 3 Remote Developer Project Process](https://medium.com/chingu/the-voyage-3-remote-developer-project-process-2eda5aea2d51)
-  *   [The Voyage 3 Handbook](https://medium.com/chingu/the-voyage-3-handbook-1487c688a17a)
- *    [So I'm Supposed to be a PM for my Remote Dev Team](https://medium.com/@tropicalchancer/so-im-supposed-to-be-a-project-manager-for-my-remote-dev-team-what-the-do-i-do-4fb8a244b85f)
+  *   [Build-2-Learn Roadmap](https://medium.com/w3develops/chapter-3-essential-skills-resources-and-how-to-prepare-for-the-cohort-edff4a4fa6d9)    
+ * [The Cohort Remote Developer Project Process](https://medium.com/w3develops/chapter-2-schedule-f6ecb9937745)
+  *   [The Cohort Handbook](https://medium.com/w3develops/w3develops-cohorts-handbook-b25ed1fd7685)
+ *    [So I'm Supposed to be a PM for my Remote Dev Team](https://medium.com/w3develops/so-im-supposed-to-be-a-project-manager-for-my-remote-dev-team-what-the-do-i-do-4257771c2d70)
 
 **Project Management Organizations**
 
   *   [Project Management Institute](https://www.pmi.org/)
   *   [Scrum Alliance](https://scrumalliance.org/)
 
-## Wise words from past Chingu Project Managers
+## Wise words from Project Managers
 
 **What kind of resource do you think would be most helpful for PMs?**
 
@@ -100,7 +92,6 @@ I think this has tripped up failing teams the most. They spend either way too mu
 
 Let me see if I can find anything specific to help.
 [     10 Classic Mistakes That Plague Software Development Projects](https://www.techrepublic.com/blog/10-things/10-classic-mistakes-that-plague-software-development-projects/)
-    [The PM’s Role in Software Development](The PM’s Role in Software Development)
     [Manage Remote Developers](https://www.upwork.com/hiring/for-clients/manage-remote-developers/)
 ### 2
 
