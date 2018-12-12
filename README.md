@@ -1,10 +1,5 @@
 # The w3Develops Project Management Repository of Knowledge
-## Table of Contents
 
- *   [Purpose](https://github.com/w3Develops/pmrok/wiki/README#purpose)
- *  [ What is a PM?](https://github.com/w3Develops/pmrok/wiki/README#what-is-a-pm)
- *   [PMRoK Site Features](https://github.com/w3Develops/pmrok/wiki/README#pmrok-site-features)
- *   [Useful Information](https://github.com/w3Develops/pmrok/wiki/README#useful-information)
 ## Purpose
 
 The w3Develops Project Management Repository of Knowledge is a place for w3Develops project managers to share information and lessons learned with one another. While no one project management methodology is used within the w3Develops organization the ones used are all rooted in and Agile and Lean way of directing and performing project work.
