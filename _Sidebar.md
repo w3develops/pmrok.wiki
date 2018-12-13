@@ -12,7 +12,7 @@
 <hr>
 <details>
 <summary>Manage a Project</summary>
- <a href="Project Manager Concepts](https://github.com/w3develops/pmrok/wiki/ManagingProj-PM-Concept">Project Manager Concepts</a>
+ <a href="https://github.com/w3develops/pmrok/wiki/ManagingProj-PM-Concept">Project Manager Concepts</a>
 <br> <a href="https://github.com/w3develops/pmrok/wiki/ManagingProj-Sprints">Your Sprints</a>
 <br> <a href="https://github.com/w3develops/pmrok/wiki/ManagingProj-MVP">Conducting a MVP</a>
 <br><a href="https://github.com/w3develops/pmrok/wiki/ManagingProj-Closure">Project Closure</a>
