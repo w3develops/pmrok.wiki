@@ -1,7 +1,3 @@
-
-
-[Goals & Expectations](https://github.com/Chingu-cohorts/pmrok/wiki/SitGuide-Analysis-Paralysis#setting-your-goals--expectations) | [Too Much New](https://github.com/Chingu-cohorts/pmrok/wiki/SitGuide-Analysis-Paralysis#case-1-too-much-new) | [Perfection ](https://github.com/Chingu-cohorts/pmrok/wiki/SitGuide-Analysis-Paralysis#case-2-perfection-is-the-enemy-of-good)| [Shiny Object](https://github.com/Chingu-cohorts/pmrok/wiki/SitGuide-Analysis-Paralysis#case-3-the-bright-shiny-new-object)
-
 The short duration of w3Develops Cohorts requires that teams strike a delicate balance between performing quality work, learning new things, and completing the project. This is made even more import by the fact that team members typically have responsibilities outside of their Cohort project such as family obligations, jobs, and school which can create more stress. The objective of the Cohort is to learn and not increase stress.
 ### Setting Your Goals & Expectations
 
